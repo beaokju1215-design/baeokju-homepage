@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "myhomepage-dev",
+      "runtimeExecutable": "C:\\Users\\beaok\\OneDrive\\문서\\Myhomepage\\.tools\\node-v22.14.0-win-x64\\node.exe",
+      "runtimeArgs": ["node_modules/next/dist/bin/next", "dev"],
+      "port": 3000
+    }
+  ]
+}
