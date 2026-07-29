@@ -12,7 +12,7 @@ const books = [
     title: "The 빨강",
     category: "시집",
     publisher: "서정시학",
-    year: "2017",
+    year: "2018",
     image: "/images/book-the빨강.jpg",
   },
   {
