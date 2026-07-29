@@ -141,7 +141,7 @@ export default function Home() {
                     alt={`${book.title} 표지`}
                     fill
                     sizes="(max-width: 640px) 45vw, 200px"
-                    className="object-cover"
+                    className="object-contain"
                   />
                 </div>
                 <div>
